@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignalX — Akıllı Borsa Sinyalleri | AI Destekli Trading</title>
+    <meta name="description" content="SignalX ile yapay zeka destekli borsa sinyalleri alın. Gerçek zamanlı analiz, yüksek başarı oranı ve profesyonel trading deneyimi.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="container navbar-inner">
+            <a href="#" class="logo">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                    <rect width="32" height="32" rx="8" fill="url(#logo-grad)"/>
+                    <path d="M8 22L13 14L18 17L24 10" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="24" cy="10" r="2.5" fill="white"/>
+                    <defs><linearGradient id="logo-grad" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#6366F1"/><stop offset="1" stop-color="#06B6D4"/></linearGradient></defs>
+                </svg>
+                <span>Signal<span class="logo-x">X</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#features">Özellikler</a></li>
+                <li><a href="#how-it-works">Nasıl Çalışır</a></li>
+                <li><a href="#pricing">Fiyatlandırma</a></li>
+                <li><a href="#testimonials">Yorumlar</a></li>
+                <li><a href="#faq">SSS</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#" class="btn btn-ghost">Giriş Yap</a>
+                <a href="#pricing" class="btn btn-primary btn-sm">Ücretsiz Başla</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menü">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="hero">
+        <div class="hero-glow"></div>
+        <div class="hero-grid-bg"></div>
+        <div class="container hero-inner">
+            <div class="hero-badge animate-on-scroll">
+                <span class="badge-dot"></span>
+                <span>Yeni: GPT-4 Destekli Piyasa Analizi</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+            <h1 class="hero-title animate-on-scroll">
+                Borsada Bir Adım<br>
+                <span class="gradient-text">Önde Olun.</span>
+            </h1>
+            <p class="hero-subtitle animate-on-scroll">
+                Yapay zeka destekli sinyal sistemiyle doğru zamanda al-sat kararları verin. 
+                Gerçek zamanlı analiz, akıllı bildirimler ve profesyonel trading deneyimi.
+            </p>
+            <div class="hero-ctas animate-on-scroll">
+                <a href="#pricing" class="btn btn-primary btn-lg">
+                    <span>Ücretsiz Deneyin</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#how-it-works" class="btn btn-outline btn-lg">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                    <span>Nasıl Çalışır?</span>
+                </a>
+            </div>
+            <div class="hero-visual animate-on-scroll">
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <div class="chart-pair">
+                            <span class="pair-icon">₿</span>
+                            <div>
+                                <strong>BTC/USDT</strong>
+                                <span class="chart-change positive">+5.42%</span>
+                            </div>
+                        </div>
+                        <div class="chart-signal signal-buy">
+                            <span class="signal-dot"></span>
+                            AL SİNYALİ
+                        </div>
+                    </div>
+                    <div class="chart-body">
+                        <svg class="chart-svg" viewBox="0 0 600 200" preserveAspectRatio="none">
+                            <defs>
+                                <linearGradient id="chartGrad" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="#6366F1" stop-opacity="0.3"/>
+                                    <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+                                </linearGradient>
+                            </defs>
+                            <path class="chart-area" d="M0,180 C50,170 80,140 120,130 C160,120 180,150 220,100 C260,50 300,80 340,60 C380,40 400,70 440,30 C480,50 520,20 560,25 L600,20 L600,200 L0,200 Z" fill="url(#chartGrad)"/>
+                            <path class="chart-line" d="M0,180 C50,170 80,140 120,130 C160,120 180,150 220,100 C260,50 300,80 340,60 C380,40 400,70 440,30 C480,50 520,20 560,25 L600,20" fill="none" stroke="#6366F1" stroke-width="3"/>
+                            <circle class="chart-dot" cx="560" cy="25" r="6" fill="#6366F1" stroke="white" stroke-width="2"/>
+                        </svg>
+                        <div class="chart-indicators">
+                            <div class="indicator">
+                                <span class="indicator-label">RSI</span>
+                                <span class="indicator-value">67.4</span>
+                            </div>
+                            <div class="indicator">
+                                <span class="indicator-label">MACD</span>
+                                <span class="indicator-value positive">+124</span>
+                            </div>
+                            <div class="indicator">
+                                <span class="indicator-label">MA(50)</span>
+                                <span class="indicator-value">42,350</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Floating signal cards -->
+                    <div class="floating-signal fs-1">
+                        <span class="fs-icon buy">↑</span>
+                        <div><strong>AAPL</strong><span class="positive">AL — $187.4</span></div>
+                    </div>
+                    <div class="floating-signal fs-2">
+                        <span class="fs-icon sell">↓</span>
+                        <div><strong>EUR/USD</strong><span class="negative">SAT — 1.0842</span></div>
+                    </div>
+                    <div class="floating-signal fs-3">
+                        <span class="fs-icon buy">↑</span>
+                        <div><strong>XAU/USD</strong><span class="positive">AL — $2,148</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== STATS ========== -->
+    <section class="stats" id="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item animate-on-scroll">
+                    <span class="stat-number" data-target="15000">0</span>
+                    <span class="stat-suffix">+</span>
+                    <p class="stat-label">Aktif Kullanıcı</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item animate-on-scroll">
+                    <span class="stat-number" data-target="94">0</span>
+                    <span class="stat-suffix">%</span>
+                    <p class="stat-label">Başarı Oranı</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item animate-on-scroll">
+                    <span class="stat-number" data-target="2500">0</span>
+                    <span class="stat-suffix">+</span>
+                    <p class="stat-label">Günlük Sinyal</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item animate-on-scroll">
+                    <span class="stat-number" data-target="50">0</span>
+                    <span class="stat-suffix">+</span>
+                    <p class="stat-label">Desteklenen Borsa</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FEATURES ========== -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Özellikler</span>
+                <h2 class="section-title">Trading için İhtiyacınız Olan<br><span class="gradient-text">Her Şey Tek Yerde</span></h2>
+                <p class="section-subtitle">Gelişmiş algoritmalar ve yapay zeka ile desteklenen kapsamlı araç setimiz.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon" style="--icon-color: #6366F1">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                    </div>
+                    <h3>AI Sinyal Motoru</h3>
+                    <p>GPT-4 ve özel ML modelleri ile teknik ve temel analiz birleştirilerek yüksek doğrulukta al-sat sinyalleri üretilir.</p>
+                </div>
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon" style="--icon-color: #06B6D4">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <h3>Gerçek Zamanlı</h3>
+                    <p>Milisaniye düzeyinde veri akışı ile piyasa hareketlerini anında yakalar, fırsatları kaçırmazsınız.</p>
+                </div>
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon" style="--icon-color: #8B5CF6">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
+                    </div>
+                    <h3>Teknik Analiz</h3>
+                    <p>RSI, MACD, Bollinger, Ichimoku ve 50+ teknik indikatörle derinlemesine piyasa analizi.</p>
+                </div>
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon" style="--icon-color: #EC4899">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 17H2a3 3 0 003 3h14a3 3 0 003-3z"/><path d="M6 8v1"/><path d="M10 8v1"/><path d="M14 8v1"/><path d="M18 8v1"/><path d="M2 12h20"/><rect x="2" y="4" width="20" height="16" rx="3"/></svg>
+                    </div>
+                    <h3>Akıllı Bildirimler</h3>
+                    <p>Telegram, e-posta ve push bildirimlerle sinyalleri anında alın. Özelleştirilebilir alarm kuralları.</p>
+                </div>
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon" style="--icon-color: #F59E0B">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>Risk Yönetimi</h3>
+                    <p>Otomatik stop-loss, take-profit seviyeleri ve portföy koruma stratejileri ile riskinizi kontrol edin.</p>
+                </div>
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon" style="--icon-color: #10B981">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <h3>Dashboard & Raporlar</h3>
+                    <p>Performans metrikleri, kazanç/kayıp raporları ve detaylı trade geçmişi ile tam kontrol.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== HOW IT WORKS ========== -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Nasıl Çalışır</span>
+                <h2 class="section-title">3 Adımda <span class="gradient-text">Profesyonel Trading</span></h2>
+                <p class="section-subtitle">Karmaşık analizleri bize bırakın, siz sadece sinyalleri takip edin.</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card animate-on-scroll">
+                    <div class="step-number">01</div>
+                    <div class="step-line"></div>
+                    <div class="step-content">
+                        <h3>Kaydolun</h3>
+                        <p>30 saniyede ücretsiz hesap oluşturun. Kredi kartı gerekmez. Hemen kullanmaya başlayın.</p>
+                    </div>
+                </div>
+                <div class="step-card animate-on-scroll">
+                    <div class="step-number">02</div>
+                    <div class="step-line"></div>
+                    <div class="step-content">
+                        <h3>Tercihlerinizi Belirleyin</h3>
+                        <p>İlgilendiğiniz piyasaları, risk toleransınızı ve bildirim tercihlerinizi ayarlayın.</p>
+                    </div>
+                </div>
+                <div class="step-card animate-on-scroll">
+                    <div class="step-number">03</div>
+                    <div class="step-line"></div>
+                    <div class="step-content">
+                        <h3>Sinyalleri Takip Edin</h3>
+                        <p>AI destekli sinyalleri alın, analiz raporlarını inceleyin ve bilinçli kararlar verin.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PRICING ========== -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Fiyatlandırma</span>
+                <h2 class="section-title">Size Uygun <span class="gradient-text">Planı Seçin</span></h2>
+                <p class="section-subtitle">Tüm planlar 14 gün ücretsiz deneme içerir. İstediğiniz zaman iptal edin.</p>
+            </div>
+            <div class="pricing-grid">
+                <!-- Starter -->
+                <div class="pricing-card animate-on-scroll">
+                    <div class="pricing-header">
+                        <h3>Başlangıç</h3>
+                        <p class="pricing-desc">Yeni başlayan yatırımcılar için</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="currency">₺</span>
+                        <span class="amount">299</span>
+                        <span class="period">/ay</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            Günlük 10 sinyal
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            Temel teknik analiz
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            E-posta bildirimleri
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            5 piyasa erişimi
+                        </li>
+                        <li class="disabled">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4B5563" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                            AI rapor analizi
+                        </li>
+                        <li class="disabled">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4B5563" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                            API erişimi
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-block">Ücretsiz Deneyin</a>
+                </div>
+                <!-- Pro -->
+                <div class="pricing-card popular animate-on-scroll">
+                    <div class="popular-badge">En Popüler</div>
+                    <div class="pricing-header">
+                        <h3>Profesyonel</h3>
+                        <p class="pricing-desc">Aktif yatırımcılar için</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="currency">₺</span>
+                        <span class="amount">799</span>
+                        <span class="period">/ay</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            Sınırsız sinyal
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            Gelişmiş teknik analiz
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            Telegram + E-posta + Push
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            Tüm piyasalar
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            AI rapor analizi
+                        </li>
+                        <li class="disabled">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4B5563" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                            API erişimi
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn-primary btn-block">Ücretsiz Deneyin</a>
+                </div>
+                <!-- Enterprise -->
+                <div class="pricing-card animate-on-scroll">
+                    <div class="pricing-header">
+                        <h3>Kurumsal</h3>
+                        <p class="pricing-desc">Profesyonel traderlar ve kurumlar</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="currency">₺</span>
+                        <span class="amount">1999</span>
+                        <span class="period">/ay</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            Sınırsız sinyal
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            Tüm analiz araçları
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            Tüm bildirim kanalları
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            Tüm piyasalar
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            AI rapor analizi
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            REST API erişimi
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-block">İletişime Geçin</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Kullanıcı Yorumları</span>
+                <h2 class="section-title">Binlerce Yatırımcının <span class="gradient-text">Güvendiği Platform</span></h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"SignalX sayesinde borsa yatırımlarımda ciddi bir dönüşüm yaşadım. AI destekli sinyaller gerçekten isabetli ve zamanlaması mükemmel."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #6366F1, #06B6D4)">AY</div>
+                        <div>
+                            <strong>Ahmet Yılmaz</strong>
+                            <span>Bireysel Yatırımcı</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"Kurumsal planı kullanıyoruz. API entegrasyonu çok kolay, sinyalleri kendi sistemimize entegre ettik. Müşteri desteği de harika."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #8B5CF6, #EC4899)">SK</div>
+                        <div>
+                            <strong>Selin Kaya</strong>
+                            <span>Portföy Yöneticisi</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"3 aydır kullanıyorum, portföyüm %32 değer kazandı. Telegram bildirimleri sayesinde hiçbir fırsatı kaçırmıyorum. Kesinlikle tavsiye ederim!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #F59E0B, #EF4444)">MD</div>
+                        <div>
+                            <strong>Mehmet Demir</strong>
+                            <span>Kripto Yatırımcısı</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">SSS</span>
+                <h2 class="section-title">Sıkça Sorulan <span class="gradient-text">Sorular</span></h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question">
+                        <span>SignalX nasıl çalışır?</span>
+                        <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>SignalX, gelişmiş yapay zeka algoritmaları ve 50'den fazla teknik indikatör kullanarak piyasa verilerini gerçek zamanlı analiz eder. Sistemimiz, geçmiş verileri ve mevcut piyasa koşullarını değerlendirerek yüksek olasılıklı al-sat sinyalleri üretir.</p>
+                    </div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question">
+                        <span>Hangi piyasaları destekliyorsunuz?</span>
+                        <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>BIST (Borsa İstanbul), Forex, Kripto paralar (BTC, ETH ve 100+ altcoin), Amerikan borsaları (NYSE, NASDAQ), emtia piyasaları (altın, gümüş, petrol) ve daha fazlasını destekliyoruz.</p>
+                    </div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question">
+                        <span>Ücretsiz deneme nasıl işliyor?</span>
+                        <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Tüm planlarımız 14 günlük ücretsiz deneme içerir. Kayıt sırasında kredi kartı bilgisi gerekmez. Deneme süreniz dolduğunda otomatik olarak ücretlendirme yapılmaz, planınızı kendiniz aktifleştirmeniz gerekir.</p>
+                    </div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question">
+                        <span>Sinyallerin başarı oranı nedir?</span>
+                        <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Son 12 aylık geçmiş verilerimize göre sinyallerimizin ortalama başarı oranı %94'tür. Ancak bu oran piyasa koşullarına göre değişebilir. Geçmiş performans gelecek sonuçları garanti etmez.</p>
+                    </div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question">
+                        <span>İstediğim zaman iptal edebilir miyim?</span>
+                        <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Evet, aboneliğinizi istediğiniz zaman tek tıkla iptal edebilirsiniz. Herhangi bir taahhüt veya ceza yoktur. İptal ettiğinizde mevcut dönem sonuna kadar hizmet almaya devam edersiniz.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA ========== -->
+    <section class="cta-section" id="cta">
+        <div class="cta-glow"></div>
+        <div class="container">
+            <div class="cta-inner animate-on-scroll">
+                <h2 class="section-title">Borsada Kazanmaya<br><span class="gradient-text">Bugün Başlayın</span></h2>
+                <p class="section-subtitle">14 gün ücretsiz deneyin. Kredi kartı gerekmez.</p>
+                <div class="cta-actions">
+                    <a href="#" class="btn btn-primary btn-lg">
+                        <span>Hemen Başlayın</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+                <p class="cta-note">Binlerce yatırımcı zaten SignalX kullanıyor.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+                            <rect width="32" height="32" rx="8" fill="url(#logo-grad2)"/>
+                            <path d="M8 22L13 14L18 17L24 10" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="24" cy="10" r="2.5" fill="white"/>
+                            <defs><linearGradient id="logo-grad2" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#6366F1"/><stop offset="1" stop-color="#06B6D4"/></linearGradient></defs>
+                        </svg>
+                        <span>Signal<span class="logo-x">X</span></span>
+                    </a>
+                    <p>Yapay zeka destekli borsa sinyalleri ile yatırımlarınızı bir üst seviyeye taşıyın.</p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </a>
+                        <a href="#" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                        </a>
+                        <a href="#" aria-label="Telegram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0h-.056zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 01.171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Ürün</h4>
+                    <ul>
+                        <li><a href="#features">Özellikler</a></li>
+                        <li><a href="#pricing">Fiyatlandırma</a></li>
+                        <li><a href="#">API Dokümantasyonu</a></li>
+                        <li><a href="#">Changelog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Şirket</h4>
+                    <ul>
+                        <li><a href="#">Hakkımızda</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Kariyer</a></li>
+                        <li><a href="#">İletişim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Yasal</h4>
+                    <ul>
+                        <li><a href="#">Gizlilik Politikası</a></li>
+                        <li><a href="#">Kullanım Şartları</a></li>
+                        <li><a href="#">KVKK</a></li>
+                        <li><a href="#">Çerez Politikası</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SignalX. Tüm hakları saklıdır.</p>
+                <p class="footer-disclaimer">Yatırım tavsiyesi niteliği taşımaz. Piyasa riski içerir.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
